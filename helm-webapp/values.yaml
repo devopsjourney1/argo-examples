@@ -9,4 +9,4 @@ configmap:
 
 image:
   name: devopsjourney1/mywebapp
-  tag: latest
+  tag: multi-arch
